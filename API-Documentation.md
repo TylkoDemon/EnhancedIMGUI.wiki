@@ -1,1 +1,1 @@
-Full API Documentation can be found [here](https://alwaystoolate.com/overmodded/#/EnhancedIMGUI/API/type/objImGui)
+Full API Documentation coming soon.
